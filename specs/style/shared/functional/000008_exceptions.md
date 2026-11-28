@@ -2,7 +2,7 @@
 id: "000008"
 title: The exceptions of the functional style are named
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

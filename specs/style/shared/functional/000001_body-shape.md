@@ -2,7 +2,7 @@
 id: "000001"
 title: A function body has one shape
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

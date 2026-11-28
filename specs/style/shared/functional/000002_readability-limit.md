@@ -2,7 +2,7 @@
 id: "000002"
 title: An expression is at most three levels deep
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

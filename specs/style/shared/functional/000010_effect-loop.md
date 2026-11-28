@@ -2,7 +2,7 @@
 id: "000010"
 title: A loop that only causes effects is a for statement
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

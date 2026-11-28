@@ -2,7 +2,7 @@
 id: "000011"
 title: A branch with three or more outcomes is a match
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

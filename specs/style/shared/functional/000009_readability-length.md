@@ -2,7 +2,7 @@
 id: "000009"
 title: An expression has at most 8 lines
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

@@ -2,7 +2,7 @@
 id: "000013"
 title: A conditional expression is nested at most one level
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

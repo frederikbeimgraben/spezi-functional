@@ -2,7 +2,7 @@
 id: "000006"
 title: A match is exhaustive
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
