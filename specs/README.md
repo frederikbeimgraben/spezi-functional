@@ -23,13 +23,19 @@ specs/
 | ID | Title | Status |
 | --- | --- | --- |
 | [S/shared/functional/000001](/specs/style/shared/functional/000001_body-shape.md) | A function body has one shape | approved |
-| [S/shared/functional/000002](/specs/style/shared/functional/000002_readability-limit.md) | Readability limits the single expression | approved |
+| [S/shared/functional/000002](/specs/style/shared/functional/000002_readability-limit.md) | An expression is at most three levels deep | approved |
 | [S/shared/functional/000003](/specs/style/shared/functional/000003_bind-once.md) | A local is bound once | approved |
 | [S/shared/functional/000004](/specs/style/shared/functional/000004_no-mutation.md) | A value is not mutated | approved |
 | [S/shared/functional/000005](/specs/style/shared/functional/000005_comprehensions.md) | Comprehensions instead of loops | approved |
-| [S/shared/functional/000006](/specs/style/shared/functional/000006_exhaustive-match.md) | A branch on one value is an exhaustive match | approved |
-| [S/shared/functional/000007](/specs/style/shared/functional/000007_frozen-data.md) | Data types are frozen by default | approved |
+| [S/shared/functional/000006](/specs/style/shared/functional/000006_exhaustive-match.md) | A match is exhaustive | approved |
+| [S/shared/functional/000007](/specs/style/shared/functional/000007_frozen-data.md) | A data type is immutable | approved |
 | [S/shared/functional/000008](/specs/style/shared/functional/000008_exceptions.md) | The exceptions of the functional style are named | approved |
+| [S/shared/functional/000009](/specs/style/shared/functional/000009_readability-length.md) | An expression has at most 8 lines | approved |
+| [S/shared/functional/000010](/specs/style/shared/functional/000010_effect-loop.md) | A loop that only causes effects is a for statement | approved |
+| [S/shared/functional/000011](/specs/style/shared/functional/000011_match-from-three.md) | A branch with three or more outcomes is a match | approved |
+| [S/shared/functional/000012](/specs/style/shared/functional/000012_two-outcomes.md) | A branch with two outcomes is a conditional expression | approved |
+| [S/shared/functional/000013](/specs/style/shared/functional/000013_flat-conditional.md) | A conditional expression is nested at most one level | approved |
+| [S/shared/functional/000014](/specs/style/shared/functional/000014_frozen-fields.md) | The collection fields of a data type are immutable | approved |
 
 ## Upstream
 
