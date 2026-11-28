@@ -13,8 +13,7 @@ scope:
 # A function body has one shape
 
 A function body must have this shape: guard checks that raise an error, then locals, then one
-`return`. The `return` can be one `return` of an expression or one `match` with one `return` in
-each case.
+`return` of an expression or one `match` with one `return` in each case.
 
 Reason: A body of this shape has one path to its result. A reader and a type checker see each
 outcome. The best body is only one `return` of one expression.
