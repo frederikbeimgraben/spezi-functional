@@ -33,7 +33,7 @@ specs/
 | [S/shared/functional/000009](/specs/style/shared/functional/000009_readability-length.md) | An expression has at most 8 lines | approved |
 | [S/shared/functional/000010](/specs/style/shared/functional/000010_effect-loop.md) | A loop that only causes effects is a for statement | approved |
 | [S/shared/functional/000011](/specs/style/shared/functional/000011_match-from-three.md) | A branch with three or more outcomes is a match | approved |
-| [S/shared/functional/000012](/specs/style/shared/functional/000012_two-outcomes.md) | A branch with two outcomes is a conditional expression | approved |
+| [S/shared/functional/000012](/specs/style/shared/functional/000012_two-outcomes.md) | A branch with two values is a conditional expression | approved |
 | [S/shared/functional/000013](/specs/style/shared/functional/000013_flat-conditional.md) | A conditional expression is nested at most one level | approved |
 | [S/shared/functional/000014](/specs/style/shared/functional/000014_frozen-fields.md) | The collection fields of a data type are immutable | approved |
 
