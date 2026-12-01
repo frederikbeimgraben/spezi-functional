@@ -21,5 +21,4 @@ A function body must have these parts, in this order:
 Between the locals, a guard `if <condition>: return <expression>` can stop the function early.
 It must have no `else` and only this one `return` in its body.
 
-Reason: A body of this shape has one path to its result. A reader and a type checker see each
-outcome. The best body is only one `return` of one expression.
+Reason: A body of this shape has one path to its result. A reader and a type checker see each outcome. The best body is only one `return` of one expression.
